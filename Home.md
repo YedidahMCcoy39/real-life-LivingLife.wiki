@@ -1,0 +1,3 @@
+Welcome to the real-life-LivingLife wiki!
+I AM LOOKING FOR PEOPLE
+* LE THAT WANT TO MAKE SOME MONEY JUST LET ME NO I AM HEAR TO HELP YOU
